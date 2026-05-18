@@ -1,0 +1,382 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #fff;
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+}
+img {
+  max-width: 100%;
+}
+
+.Container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+.Container-sm {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px;
+}
+.Navbar .Container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.Navbar .main-menu ul {
+  display: flex;
+  align-items: center;
+}
+
+nav ul li {
+  list-style: none;
+  margin: 0.5rem;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: black;
+}
+
+nav ul li a:hover {
+  cursor: pointer;
+}
+.Navbar .hamburger-button {
+  display: none;
+  padding: 10px;
+  background-color: #f5f5f5;
+  border: none;
+  cursor: pointer;
+  z-index: 3;
+}
+.Navbar .hamburger-icon {
+  width: 20px;
+  height: 3px;
+  background: #333;
+  margin: 3px;
+}
+.Navbar .mobile-menu {
+  position: fixed;
+  top: 0;
+  right: -300px;
+  width: 250px;
+  height: 100%;
+  z-index: 2;
+  background: #fff;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+  transition: right 0.3s ease-in-out;
+}
+.mobile-menu ul {
+  margin-top: 100px;
+  padding: 0px 20px;
+}
+.mobile-menu ul li {
+  padding: 10px;
+}
+.mobile-menu.active {
+  right: 0px;
+}
+.Hero {
+  margin-bottom: 40px;
+}
+
+.Hero .Container {
+  background: url(images/hero-bg.png) no-repeat;
+  background-size: contain;
+  background-position: center bottom;
+  height: 550px;
+}
+
+.Hero-content {
+  width: 70%;
+}
+
+.Hero-text {
+  width: 70%;
+}
+
+.video {
+  background-color: black;
+  color: #fff;
+}
+
+.video-heading {
+  padding: 1rem;
+}
+
+.video-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.video-content button {
+  margin: 40px;
+}
+
+.testimonials {
+  background-color: rgba(0, 0, 0, 0.936);
+  color: #fff;
+  padding: 20px;
+}
+.testimonials h1 {
+  width: 50%;
+}
+
+.testimonial-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.card {
+  background-color: #fff;
+  color: black;
+  border-radius: 10px;
+  margin: 10px;
+  padding: 10px;
+}
+
+.card p:nth-child(2) {
+  margin-top: 10px;
+  font-weight: 600;
+}
+.pricing {
+  margin-bottom: 50px;
+}
+.pricing-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+.p-card {
+  margin: 40px 10px;
+  padding: 10px 40px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+}
+.p-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.p-card ul li::before {
+  content: "✓";
+  margin-right: 8px;
+}
+.simple {
+  margin-top: 80px;
+  background-color: #fafafa;
+}
+.premium {
+  background-color: #131316;
+  color: #fff;
+}
+.p-card button {
+  margin: 20px;
+}
+.statement {
+  display: flex;
+  justify-content: space-between;
+}
+.statement p {
+  width: 70%;
+}
+.toggleBtn {
+  background-color: #fff;
+  border: none;
+  font-size: 30px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+.toggleBtn.open {
+  transform: rotate(45deg);
+}
+.answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+.footer {
+  background-color: black;
+  color: white;
+}
+
+.footer-content {
+  padding-top: 80px;
+  padding-bottom: 40px;
+}
+.footer-nav {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.footer-form {
+  background-color: white;
+  color: black;
+  border-radius: 10px;
+  margin: 30px 80px 20px 0px;
+  padding: 20px;
+
+}
+.footer-form input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid;
+  margin: 5px;
+}
+.text-xxl {
+  font-size: 3rem;
+  line-height: 1.2;
+  font-weight: 600;
+  margin: 40px 0 20px;
+}
+
+.text-xl {
+  font-size: 2.2rem;
+  line-height: 1.4;
+  font-weight: normal;
+  margin: 40px 0 20px;
+}
+
+.text-lg {
+  font-size: 1.8rem;
+  line-height: 1.4;
+  font-weight: normal;
+  margin: 30px 0 20px;
+}
+
+.text-md {
+  font-size: 1.2rem;
+  line-height: 1.4;
+  font-weight: normal;
+  margin: 20px 0 20px;
+}
+
+.text-sm {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  font-weight: normal;
+  margin: 10px 0 5px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.Btn-P {
+  padding: 1rem;
+  color: white;
+  background-color: #4891ff;
+  border: none;
+  border-radius: 10px;
+}
+
+.Btn-P:hover {
+  color: white;
+  background-color: #1570f9;
+  cursor: pointer;
+}
+
+.Btn-S {
+  padding: 1rem;
+  color: black;
+  background-color: #f5f5f5;
+  border: none;
+  border-radius: 10px;
+}
+
+.Btn-S:hover {
+  color: white;
+  background-color: #4891ff;
+  cursor: pointer;
+}
+
+.Btn-PS {
+  padding: 0.8rem;
+  color: white;
+  background-color: #4891ff;
+  border: none;
+  border-radius: 10px;
+}
+
+.Btn-PS:hover {
+  color: white;
+  background-color: #1570f9;
+  cursor: pointer;
+}
+
+.Btn-SS {
+  padding: 0.8rem;
+  color: black;
+  background-color: #f5f5f5;
+  border: none;
+  border-radius: 10px;
+}
+
+.Btn-SS:hover {
+  color: white;
+  background-color: #4891ff;
+  cursor: pointer;
+}
+
+@media (max-width: 960px) {
+  .text-xxl {
+    font-size: 2.5rem;
+  }
+}
+@media (max-width: 670px) {
+  .Navbar .main-menu ul {
+    display: none;
+  }
+  .Navbar .hamburger-button {
+    display: block;
+  }
+  .Hero .Container {
+    text-align: center;
+    background: url(images/hero-bg-mobile.png) no-repeat;
+    background-size: contain;
+    background-position: bottom;
+    max-width: 310px;
+    height: 850px;
+  }
+  .Hero .Container a button {
+    margin: 10px;
+    width: 100%;
+  }
+  .Hero-content {
+    width: 100%;
+  }
+
+  .Hero-text {
+    width: 100%;
+  }
+  .testimonials h1 {
+    width: 100%;
+  }
+  .testimonial-content,
+  .pricing-cards {
+    grid-template-columns: 1fr;
+  }
+  .footer-nav {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 500px) {
+  .text-xxl {
+    font-size: 2rem;
+  }
+}
+@media (max-width: 360px) {
+  /* .Container, .Container-sm { padding: 15px; } */
+  /* .Hero .Container { min-height: 400px; height: auto; } */
+  /* .footer-form { margin: 20px 0; } */
+  /* .p-card { padding: 10px 15px; } */
+  /* .text-xxl { font-size: 1.6rem; } */
+}
