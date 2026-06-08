@@ -92,7 +92,7 @@ nav ul li a:hover {
   background: url(images/hero-bg.png) no-repeat;
   background-size: contain;
   background-position: center bottom;
-  height: 550px;
+  height: 620px;
 }
 
 .Hero-content {
@@ -344,7 +344,7 @@ nav ul li a:hover {
     background-size: contain;
     background-position: bottom;
     max-width: 310px;
-    height: 850px;
+    height: 880px;
   }
   .Hero .Container a button {
     margin: 10px;
@@ -374,9 +374,9 @@ nav ul li a:hover {
   }
 }
 @media (max-width: 360px) {
-  /* .Container, .Container-sm { padding: 15px; } */
-  /* .Hero .Container { min-height: 400px; height: auto; } */
-  /* .footer-form { margin: 20px 0; } */
-  /* .p-card { padding: 10px 15px; } */
-  /* .text-xxl { font-size: 1.6rem; } */
+  /* .Container, .Container-sm { padding: 15px; }
+  .Hero .Container { min-height: 400px; height: auto; }
+  .footer-form { margin: 20px 0; }
+  .p-card { padding: 10px 15px; }
+  .text-xxl { font-size: 1.6rem; } */
 }
